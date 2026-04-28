@@ -28,6 +28,15 @@ st.markdown(
         border-radius: 10px;
         padding: 12px 16px;
     }
+    /* Heading colors */
+    h1 {color: #1B4F72 !important;}
+    h2, h3 {color: #2874A6 !important;}
+    /* Align nav dropdown vertically with title */
+    div[data-testid="column"]:last-child {
+        display: flex;
+        align-items: flex-end;
+        padding-bottom: 6px;
+    }
     </style>""",
     unsafe_allow_html=True,
 )
